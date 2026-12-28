@@ -1,0 +1,3 @@
+# Keep pyspark in step with SPARK_VERSION in docker/Dockerfile.
+pyspark==3.5.7
+kafka-python==2.3.3
